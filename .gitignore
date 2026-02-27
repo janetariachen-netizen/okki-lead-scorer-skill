@@ -1,0 +1,19 @@
+.DS_Store
+__pycache__/
+*.pyc
+
+# Local dependency cache for optional .numbers support
+.vendor/
+
+# Generated scoring outputs (may contain customer-sensitive data)
+*_okki_scored.csv
+*_okki_scored_logic.json
+
+# User data exports
+*.xlsx
+*.xls
+*.csv
+*.numbers
+
+# Release artifacts
+dist/

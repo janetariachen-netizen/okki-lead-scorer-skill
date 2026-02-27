@@ -1,0 +1,3 @@
+admin_mbr_id,公司名称,区域,一级类目中文,二级类目中文,buyer_L1_90d,buyer_L3_90d,uv_30d,opp_30d,investment_2y,p4p_spend,brand_ad_amt,has_okki_contract,has_xiaoman_spend,score_A_assets,score_B_flow,score_C_budget,score_D_uplift,potential_score,tier,top_reasons,risk_flags
+demo_account_001,示例公司A,示例区域,服装及配饰,休闲运动服,1200,320,25000,320,260000,18000,8000,false,false,18.90,19.10,17.30,20.40,75.70,A,L1买家1200;30天商机320;未买OKKI,无
+demo_account_002,示例公司B,示例区域,礼品与工艺品,钥匙扣,380,65,4200,35,38000,1200,0,false,false,2.10,1.50,1.80,9.60,15.00,C,L1买家380;30天商机35;2年投资38000,需补充公司人数/L1买家规模不足
